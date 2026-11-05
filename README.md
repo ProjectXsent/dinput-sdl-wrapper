@@ -4,7 +4,7 @@ A drop-in `dinput.dll` that gives old DirectInput games modern controller suppor
 
 Plug in an Xbox, PlayStation, Switch or any other SDL-supported pad and the game sees it as an ordinary DirectInput joystick, with working buttons, sticks, d-pad, triggers and rumble. Everything is configured in a plain `dinput_sdl.ini`.
 
-Tested in Breath of Fire IV and Resident Evil 3 (Steam/GOG).
+Tested in Final Fantasy VIII (2013 Steam), Breath of Fire IV, Resident Evil 3, Dino Crisis 1 & 2 (Steam/GOG).
 
 ## Features
 
