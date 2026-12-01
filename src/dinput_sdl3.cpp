@@ -142,7 +142,7 @@ static void LoadConfig()
     c.stickDeadzone = std::min(90, std::max(0, geti("Input", "StickDeadzone", 8)));
     c.triggerThreshold = std::min(100, std::max(0, geti("Input", "TriggerThreshold", 30)));
     c.dpadAsPov = geti("Input", "DPadAsPOV", 1) != 0;
-    gets("Input", "DPadAsStick", "None", buf, sizeof buf);
+    gets("Input", "DPadAsStick", "Left", buf, sizeof buf);
     if (!_stricmp(buf, "Left") || !_stricmp(buf, "LeftStick")) c.dpadStick = 1;
     else if (!_stricmp(buf, "Right") || !_stricmp(buf, "RightStick")) c.dpadStick = 2;
     else c.dpadStick = 0;
